@@ -1,4 +1,10 @@
 # PQCrypto-README
+
+```
+> [!IMPORTANT]
+> This project is for academic research only, should not be used for any other purpose, and is no longer maintained.
+```
+
 ## 1 PQCrypto: Integrating Post Quantum Cryptography into Golang
 
 **PQCrypto** is a cryptography project conducted by Chongqing University, China, which considers crypto agility and integrates [go 1.17.6 crypto](https://github.com/golang/go/tree/master/src/crypto)[^1](a fork of it), [Open Quantum Safe (OQS) liboqs/liboqs-go 0.7.1](https://openquantumsafe.org/)[^2] and [tjfoc gmsm-1.4.1](https://github.com/tjfoc/gmsm)[^3]. This project aims to study the migration and application adaptation of post quantum cryptography (PQC) algorithms and Chinese national commercial cryptography algorithms (sm-series).
