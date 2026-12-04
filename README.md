@@ -1,9 +1,7 @@
 # PQCrypto-README
 
-```
 > [!IMPORTANT]
 > This project is for academic research only, should not be used for any other purpose, and is no longer maintained.
-```
 
 ## 1 PQCrypto: Integrating Post Quantum Cryptography into Golang
 
